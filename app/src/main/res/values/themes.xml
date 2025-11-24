@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Calc" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/Black_Chocolate</item>
+        <item name="colorPrimaryDark">@color/Falu_Red</item>
+        <item name="colorAccent">@color/Jasper</item>
+    </style>
+</resources>
